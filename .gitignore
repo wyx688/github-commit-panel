@@ -1,0 +1,10 @@
+# 运行时生成的东西，不进仓库
+panel-state.json
+repo-url.txt
+logs/
+*.log
+
+# Windows / 编辑器杂项
+Thumbs.db
+desktop.ini
+.DS_Store
